@@ -4,7 +4,7 @@ My name is Aleksey and I'm a Flutter developer. I love building beautiful, smoot
 
 ## Projects
 
-### Tour Manager
+### [Tour Manager](https://github.com/wyroxx/guide-manager)
 
 A full-featured platform for tour guides and excursion managers, connecting guides and administrators in a single workflow.
 
@@ -18,7 +18,7 @@ Guides can sign up for excursions and manage their schedules through the mobile 
 - Implemented the core business logic for excursions, guides, applications, and companies
 - Built role-based access control and permission management
 
-### Fitness Tracker
+### [Fitness Tracker](https://github.com/wyroxx/fitness-tracker)
 
 Mobile app for tracking workout history and personal progress with AI-powered assistant. 
 
@@ -29,7 +29,7 @@ Mobile app for tracking workout history and personal progress with AI-powered as
 - Feature-first architecture and Riverpod state management
 - Integrated an AI assistant for personalized training advice
 
-### Digital Car Twin
+### [Digital Car Twin](https://github.com/my-talking-shaha/my-talking-shaha)
 
 A Flutter app for car owners to manage vehicle maintenance history, track analytics, and manage multiple cars.
 
@@ -47,8 +47,8 @@ AI-powered assistant acts as a virtual car expert, analyzing vehicle data and pr
   <img src="https://github.com/devicons/devicon/blob/master/icons/dart/dart-original.svg" height="80" />
   &nbsp;&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" height="80" />
+   &nbsp;&nbsp;
+  <img src="https://github.com/wyroxx/wyroxx/blob/main/riverpod.png" height="80" />
   &nbsp;&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-original.svg" height="80" />
-   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/rrousselGit/riverpod/refs/heads/master/resources/icon/Facebook%20Cover%20A.png" height="80" />
 </p>
