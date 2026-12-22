@@ -1,6 +1,6 @@
 ## About me
 
-My name is Aleksey and I'm a Flutter developer. I love building beautiful, smooth and modern apps. I'm interested in creating clean UI/UX, designing maintainable architectures, and turning ideas into products with a great user experience.
+My name is Aleksey and I'm a Flutter and iOS developer. I love building beautiful, smooth and modern apps. I'm interested in creating clean UI/UX, designing maintainable architectures, and turning ideas into products with a great user experience.
 
 ## Projects
 
@@ -45,6 +45,10 @@ AI-powered assistant acts as a virtual car expert, analyzing vehicle data and pr
 ## Tech Stack
 
 <p align="center">
+  <img src="https://github.com/devicons/devicon/blob/master/icons/swift/swift-original.svg" height="84" />
+  &nbsp;&nbsp;
+  <img src="https://github.com/wyroxx/wyroxx/blob/main/swiftui.png" height="80" />
+  &nbsp;&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/dart/dart-original.svg" height="80" />
   &nbsp;&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" height="80" />
