@@ -53,7 +53,5 @@ AI-powered assistant acts as a virtual car expert, analyzing vehicle data and pr
   &nbsp;&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" height="80" />
    &nbsp;&nbsp;
-  <img src="https://github.com/wyroxx/wyroxx/blob/main/riverpod.png" height="80" />
-  &nbsp;&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-original.svg" height="80" />
+  <img src="https://github.com/pheralb/svgl/blob/main/static/library/firebase.svg" height="86" />
 </p>
